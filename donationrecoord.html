@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Donation Record</title>
+  <link rel="stylesheet" type="text/css" href="donationrecord.css">
+  <script src="donationrecord.js"></script>
+</head>
+<body>
+
+  <div class="topnav">
+    <span class="brand">Blood Donor Finder</span>
+
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">Donors</a>
+      <a href="#">Requests</a>
+      <a href="#">Search</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#" class="logout">Logout</a>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="card">
+      <h1>Add Donation Record</h1>
+      <p class="sub">
+        Submit the details of your donation to keep track of your lifesaving contribution.
+      </p>
+
+      <form action="#" method="post" onsubmit="return validateForm()">
+        <fieldset>
+          <legend>Donation Details</legend>
+
+          <label for="donation-date">Donation Date</label>
+          <input type="date" id="donation-date" name="donation-date">
+          <span id="dateError"></span>
+
+          <label for="hospital-name">Hospital Name</label>
+          <input type="text" id="hospital-name" name="hospital-name" placeholder="Enter hospital name">
+          <span id="hospitalError"></span>
+
+          <label for="blood-group">Blood Group</label>
+          <select id="blood-group" name="blood-group">
+            <option value="">Select blood group</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+          </select>
+          <span id="bloodError"></span>
+
+          <label for="recipient-name">Recipient Name</label>
+          <input type="text" id="recipient-name" name="recipient-name" placeholder="Enter recipient name">
+          <span id="recipientError"></span>
+
+          <button type="submit" class="save-btn">Save Record</button>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
