@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Donor - Blood Donor Finder</title>
+  <link rel="stylesheet" href="contactdonor.css">
+
+  
+  <script src="contactdonor.js"></script>
+</head>
+<body>
+
+  <nav class="topnav">
+    <div class="brand">Blood Donor Finder</div>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">My Requests</a>
+      <a href="#">Donor Details</a>
+      <a href="#" class="logout">Logout</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="card">
+      <h1>Contact Donor</h1>
+      <p class="sub">Send a message to the donor.</p>
+
+      
+      <form action="#" method="post" onsubmit="return validateForm()">
+        <fieldset>
+          <legend>Message Details</legend>
+
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+          <!-- পরিবর্তন ৩: error span -->
+          <span id="nameError"></span>
+
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+          <span id="phoneError"></span>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+          <span id="messageError"></span>
+
+          <button type="submit" class="btn">Send Message</button>
+          <a href="donordetails.html" class="back-btn">← Back to Donor Details</a>
+        </fieldset>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+</html>
